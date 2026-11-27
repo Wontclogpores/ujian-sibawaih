@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مَوْسُوعَةُ كِتَابِ سِيبَوَيْهِ التَّفَاعُلِيَّةُ — أَبْوَابُ النَّفْيِ بِلَا [٢/ ٢٧٤–٣٠٠]</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- TOP STICKY HEADER -->
+  <header class="sticky top-0 z-40 sticky-nav">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6">
+      <div class="flex flex-wrap items-center justify-between gap-2.5 py-2.5">
+        <div class="flex items-center gap-3 min-w-0">
+          <div class="w-10 h-10 rounded-xl flex items-center justify-center font-bold text-white shadow-sm shrink-0 text-lg" style="background: linear-gradient(135deg, #0F5132, #A9791D);">
+            س
+          </div>
+          <div class="min-w-0">
+            <h1 class="text-sm sm:text-lg font-extrabold leading-tight truncate">الشَّرْحُ التَّفَاعُلِيُّ لِكِتَابِ سِيبَوَيْهِ: أَبْوَابُ النَّفْيِ بِلَا</h1>
+            <p class="text-[11px] sm:text-xs truncate" style="color: var(--text-muted);">الجُزْءُ ٢ (ص ٢٧٤–٣٠٠) • ٨ أَبْوَابٍ • ٣٩ مَقْطَعًا • ٨٠ جَدْوَلًا • ٩٥ سُؤَالًا امْتِحَانِيًّا</p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-1.5 sm:gap-2">
+          <!-- Readiness Progress -->
+          <button id="readiness-btn" type="button" class="flex items-center gap-2 px-2.5 py-1.5 rounded-xl subtle-surface text-xs cursor-pointer hover:opacity-90" title="تفاصيل الجاهزية للامتحان">
+            <span class="hidden sm:inline" style="color: var(--text-muted);">الجَاهِزِيَّةُ:</span>
+            <div class="w-16 sm:w-24 h-2 rounded-full overflow-hidden" style="background: var(--border-color);">
+              <div id="global-progress-bar" class="h-full transition-all duration-300" style="width: 0%; background: var(--accent);"></div>
+            </div>
+            <span id="global-progress-text" class="font-extrabold" style="color: var(--accent);">٠٪</span>
+          </button>
+
+          <!-- Study Plan Modal Trigger -->
+          <button id="study-plan-btn" type="button" class="px-2.5 py-1.5 rounded-xl text-xs font-bold cursor-pointer transition hover:opacity-90" style="background: var(--gold-soft); color: var(--gold); border: 1px solid var(--gold);">
+            ⏱️ خُطَّةُ ٩٠ دَقِيقَةً
+          </button>
+
+          <!-- Quick Search Shortcut -->
+          <button id="quick-search-btn" type="button" class="px-2.5 py-1.5 rounded-xl card-surface text-xs font-bold cursor-pointer hover:opacity-90" title="بحث شامل (Ctrl+K)">
+            🔍 <span class="hidden md:inline">بَحْثٌ</span>
+          </button>
+
+          <!-- Font Stepper -->
+          <div class="flex items-center rounded-xl card-surface overflow-hidden text-xs font-bold">
+            <button id="font-dec-btn" type="button" class="px-2 py-1.5 hover:opacity-75 cursor-pointer" title="تصغير خط المتن">ع-</button>
+            <span class="opacity-30">|</span>
+            <button id="font-inc-btn" type="button" class="px-2 py-1.5 hover:opacity-75 cursor-pointer" title="تكبير خط المتن">ع+</button>
+          </div>
+
+          <!-- Theme Toggle -->
+          <button id="theme-toggle-btn" type="button" class="px-2.5 py-1.5 rounded-xl card-surface text-xs font-bold flex items-center gap-1 cursor-pointer hover:opacity-90" aria-label="تبديل المظهر">
+            <span id="theme-icon">🌙</span>
+            <span id="theme-label" class="hidden sm:inline">اللَّيْلِيُّ</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- 7 MAIN TABS -->
+      <nav id="main-nav" class="flex items-center gap-1 overflow-x-auto no-scrollbar pb-0.5" aria-label="التنقل الرئيسي">
+        <button type="button" data-tab="map" class="nav-tab active px-3.5 py-2.5 rounded-t-lg text-xs sm:text-sm">⚡ الخَرِيطَةُ وَالمُحَاكِي</button>
+        <button type="button" data-tab="reader" class="nav-tab px-3.5 py-2.5 rounded-t-lg text-xs sm:text-sm">📖 المَتْنُ وَالشَّرْحُ الكَامِلُ</button>
+        <button type="button" data-tab="quotes" class="nav-tab px-3.5 py-2.5 rounded-t-lg text-xs sm:text-sm">🎯 مُدَرِّبُ العِبَارَاتِ (٥٨)</button>
+        <button type="button" data-tab="taqsim" class="nav-tab px-3.5 py-2.5 rounded-t-lg text-xs sm:text-sm">📊 التَّقْسِيمَاتُ وَالعِلَلُ</button>
+        <button type="button" data-tab="shawahid" class="nav-tab px-3.5 py-2.5 rounded-t-lg text-xs sm:text-sm">📜 الشَّوَاهِدُ وَالنُّحَاةُ</button>
+        <button type="button" data-tab="quiz" class="nav-tab px-3.5 py-2.5 rounded-t-lg text-xs sm:text-sm">🧪 البِطَاقَاتُ وَالِاخْتِبَارُ</button>
+        <button type="button" data-tab="search" class="nav-tab px-3.5 py-2.5 rounded-t-lg text-xs sm:text-sm">🔍 البَحْثُ الشَّامِلُ</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN VIEWPORT -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 py-5">
+
+    <!-- ==================== TAB 1: MAP & SIMULATORS ==================== -->
+    <section id="view-map" class="space-y-6">
+      <!-- Quick KPI Strip -->
+      <div id="map-kpi-strip" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5"></div>
+
+      <!-- 8 Golden Rules -->
+      <div class="card-surface rounded-2xl p-4 sm:p-5 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 class="text-base sm:text-lg font-extrabold" style="color: var(--accent);">🔑 الأُصُولُ الثَّمَانِيَةُ الجَامِعَةُ لِفَهْمِ سِيبَوَيْهِ (ص ٢٧٤–٣٠٠)</h2>
+            <p class="text-xs sm:text-sm" style="color: var(--text-muted);">اضْبِطْ هَذِهِ القَوَاعِدَ الثَّمَانِيَ أَوَّلًا لِتَفْهَمَ ٩٠٪ مِنْ تَعْلِيلَاتِ الأَبْوَابِ الثَّمَانِيَةِ بِسُرْعَةٍ فَائِقَةٍ.</p>
+          </div>
+          <button id="toggle-principles-btn" type="button" class="pill-btn text-xs">طَيٌّ / فَتْحٌ</button>
+        </div>
+        <div id="core-principles-grid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-3"></div>
+      </div>
+
+      <!-- Interactive Mindmap + Inspector -->
+      <div class="card-surface rounded-2xl p-4 sm:p-5 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 class="text-base sm:text-lg font-extrabold">🧠 الخَرِيطَةُ الذِّهْنِيَّةُ التَّفَاعُلِيَّةُ لِلْأَبْوَابِ الثَّمَانِيَةِ</h2>
+            <p class="text-xs" style="color: var(--text-muted);">اضْغَطْ عَلَى أَيِّ عُقْدَةٍ لِقِرَاءَةِ تَفَاصِيلِهَا وَشَوَاهِدِهَا، أَوِ انْتَقِلْ مُبَاشَرَةً إِلَى مَوْضِعِهَا فِي المَتْنِ.</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-1.5">
+            <button type="button" id="mm-expand-all" class="px-3 py-1.5 rounded-lg text-xs font-bold subtle-surface cursor-pointer">تَوْسِيعُ الكُلِّ</button>
+            <button type="button" id="mm-collapse-all" class="px-3 py-1.5 rounded-lg text-xs font-bold subtle-surface cursor-pointer">طَيُّ الكُلِّ</button>
+            <button type="button" id="mm-zoom-in" class="px-2.5 py-1.5 rounded-lg text-xs font-bold subtle-surface cursor-pointer">+</button>
+            <button type="button" id="mm-zoom-out" class="px-2.5 py-1.5 rounded-lg text-xs font-bold subtle-surface cursor-pointer">-</button>
+            <button type="button" id="mm-zoom-reset" class="px-2.5 py-1.5 rounded-lg text-xs font-bold subtle-surface cursor-pointer">١٠٠٪</button>
+            <button type="button" id="mm-mode-toggle" class="px-3 py-1.5 rounded-lg text-xs font-bold text-white cursor-pointer" style="background: var(--navy);">عَرْضٌ هَرَمِيٌّ</button>
+          </div>
+        </div>
+
+        <input id="mm-search-input" type="search" placeholder="ابْحَثْ دَاخِلَ الخَرِيطَةِ (مِثْلُ: يُونُس، لَكَ، عَاقِلًا، الكَاف، سِيَّمَا)..." class="w-full px-3.5 py-2 rounded-xl text-xs sm:text-sm subtle-surface focus:outline-none" />
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
+          <div class="lg:col-span-8">
+            <div id="mm-canvas-container" class="mm-canvas-wrap">
+              <div id="mm-tree-mount" class="mm-tree-root"></div>
+            </div>
+            <div id="mm-outline-mount" class="hidden subtle-surface rounded-2xl p-4 space-y-2 max-h-[68vh] overflow-y-auto"></div>
+          </div>
+
+          <aside class="lg:col-span-4 subtle-surface rounded-2xl p-4 sm:p-5 space-y-3 lg:sticky lg:top-32">
+            <div class="flex items-center justify-between gap-2 border-b pb-2" style="border-color: var(--border-color);">
+              <span id="mm-insp-badge" class="text-xs font-bold px-2.5 py-0.5 rounded-full" style="background: var(--gold-soft); color: var(--gold);">تَفَاصِيلُ العُقْدَةِ</span>
+            </div>
+            <h3 id="mm-insp-title" class="text-base sm:text-lg font-extrabold leading-snug"></h3>
+            <p id="mm-insp-detail" class="font-classical text-base leading-relaxed"></p>
+            <div id="mm-insp-examples-wrap" class="p-3 rounded-xl card-surface">
+              <div class="text-xs font-bold mb-1" style="color: var(--accent);">الشَّوَاهِدُ وَالأَمْثِلَةُ:</div>
+              <div id="mm-insp-examples" class="font-classical text-sm"></div>
+            </div>
+            <button type="button" id="mm-jump-btn" class="w-full py-2.5 px-3 rounded-xl text-xs sm:text-sm font-bold text-white cursor-pointer transition hover:opacity-90" style="background: var(--accent);">
+              📖 افْتَحِ المَقْطَعَ فِي المَتْنِ الكَامِلِ
+            </button>
+          </aside>
+        </div>
+      </div>
+
+      <!-- Interactive Simulators -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+        <!-- Simulator A: Ism La -->
+        <div class="card-surface rounded-2xl p-4 sm:p-5 space-y-3">
+          <div>
+            <h3 class="text-base font-extrabold" style="color: var(--accent);">⚙️ مُحَاكِي حُكْمِ اسْمِ «لَا» (١٢ حَالَةً تَطْبِيقِيَّةً)</h3>
+            <p class="text-xs" style="color: var(--text-muted);">اخْتَرِ الصُّورَةَ التَّرْكِيبِيَّةَ لِتَرَى الضَّبْطَ الإِعْرَابِيَّ وَالعِلَّةَ وَآرَاءَ النُّحَاةِ فَوْرًا.</p>
+          </div>
+          <select id="sim-ism-select" class="w-full px-3 py-2.5 rounded-xl text-xs sm:text-sm subtle-surface font-bold focus:outline-none"></select>
+          <div id="sim-ism-output" class="space-y-3"></div>
+        </div>
+
+        <!-- Simulator B: Tawabi & Khabar -->
+        <div class="card-surface rounded-2xl p-4 sm:p-5 space-y-3">
+          <div>
+            <h3 class="text-base font-extrabold" style="color: var(--navy);">🧩 مُحَاكِي النَّعْتِ وَالعَطْفِ وَالبَدَلِ وَالخَبَرِ</h3>
+            <p class="text-xs" style="color: var(--text-muted);">اخْتَرْ مَوْضِعَ التَّابِعِ أَوِ الخَبَرِ لِتَعْرِفَ مَتَى يَجِبُ التَّنْوِينُ وَمَتَى يَجُوزُ البِنَاءُ وَمَتَى يَرْتَفِعُ عَلَى المَوْضِعِ.</p>
+          </div>
+          <select id="sim-tawabi-select" class="w-full px-3 py-2.5 rounded-xl text-xs sm:text-sm subtle-surface font-bold focus:outline-none"></select>
+          <div id="sim-tawabi-output" class="space-y-3"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: FULL READER ==================== -->
+    <section id="view-reader" class="hidden space-y-5">
+      <!-- Collapsible Cover & Sources -->
+      <div class="card-surface rounded-2xl p-4 sm:p-5 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span id="cover-badge" class="inline-block text-xs font-bold px-3 py-1 rounded-full text-white mb-1" style="background: var(--accent);"></span>
+            <h2 id="cover-title" class="text-base sm:text-xl font-extrabold"></h2>
+          </div>
+          <button id="toggle-cover-btn" type="button" class="pill-btn text-xs">عَرْضُ المَنْهَجِ وَالمَصَادِرِ</button>
+        </div>
+        <div id="cover-details" class="hidden pt-3 border-t space-y-3" style="border-color: var(--border-color);"></div>
+      </div>
+
+      <!-- Chapter Selector + Controls -->
+      <div class="card-surface rounded-2xl p-3.5 sm:p-4 space-y-3">
+        <div id="reader-chapter-pills" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1"></div>
+
+        <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t" style="border-color: var(--border-color);">
+          <div id="reader-section-pills" class="flex flex-wrap items-center gap-1.5"></div>
+
+          <div class="flex flex-wrap items-center gap-2">
+            <select id="reader-scholar-filter" class="px-2.5 py-1.5 rounded-xl text-xs subtle-surface font-bold">
+              <option value="all">تَمْيِيزُ شَارِحٍ: الجَمِيعُ</option>
+              <option value="السِّيرَافِي">أَبُو سَعِيدٍ السِّيرَافِيُّ</option>
+              <option value="الفَارِسِي">أَبُو عَلِيٍّ الفَارِسِيُّ</option>
+              <option value="الرُّمَّانِي">أَبُو الحَسَنِ الرُّمَّانِيُّ</option>
+              <option value="الشَّنْتَمَرِي">الأَعْلَمُ الشَّنْتَمَرِيُّ</option>
+              <option value="أَبُو مُحَمَّد">أَبُو مُحَمَّدٍ السِّيرَافِيُّ</option>
+            </select>
+            <button id="reader-test-mode-btn" type="button" class="pill-btn text-xs">👁️ وَضْعُ اخْتَبِرْ فَهْمَكَ لِلْمَتْنِ</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Chapter Content Mount -->
+      <div id="reader-mount" class="space-y-5"></div>
+    </section>
+
+    <!-- ==================== TAB 3: TYPE-1 QUOTE TRAINER ==================== -->
+    <section id="view-quotes" class="hidden space-y-4">
+      <div class="card-surface rounded-2xl p-4 sm:p-5 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 class="text-base sm:text-lg font-extrabold">🎯 مُدَرِّبُ عِبَارَاتِ المَتْنِ — النَّوْعُ الأَوَّلُ (٥٨ سُؤَالًا)</h2>
+            <p class="text-xs sm:text-sm" style="color: var(--text-muted);">نَمَطُ الأُسْتَاذِ فِي الامْتِحَانِ: عِبَارَةٌ مِنْ مَتْنِ سِيبَوَيْهِ ← اشْرَحْ مُرَادَهَا الإِجْمَالِيَّ ثُمَّ التَّفْصِيلَ وَالتَّمْثِيلَ.</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <button id="q1-blind-btn" type="button" class="pill-btn text-xs">🙈 إِخْفَاءُ رَقْمِ البَابِ وَالصَّفْحَةِ</button>
+            <button id="q1-unmastered-btn" type="button" class="pill-btn text-xs">غَيْرُ المُتْقَنَةِ فَقَطْ</button>
+          </div>
+        </div>
+        <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t" style="border-color: var(--border-color);">
+          <div id="q1-chapter-pills" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1"></div>
+          <span id="q1-stats" class="text-xs font-extrabold" style="color: var(--accent);"></span>
+        </div>
+      </div>
+
+      <div id="q1-list" class="space-y-4"></div>
+    </section>
+
+    <!-- ==================== TAB 4: TAQSIMAT & TYPE-2 ESSAY ==================== -->
+    <section id="view-taqsim" class="hidden space-y-4">
+      <div class="card-surface rounded-2xl p-4 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex flex-wrap gap-2">
+          <button type="button" data-taq-sub="type2" class="pill-btn active">📝 أَسْئِلَةُ التَّقْسِيمَاتِ وَالعِلَلِ — النَّوْعُ ٢ (٣٧ سُؤَالًا)</button>
+          <button type="button" data-taq-sub="atlas" class="pill-btn">📊 أَطْلَسُ الجَدَاوِلِ وَالتَّقْسِيمَاتِ (٨٠ جَدْوَلًا)</button>
+        </div>
+        <span id="taq-stats" class="text-xs font-extrabold" style="color: var(--accent);"></span>
+      </div>
+
+      <!-- Sub-view 1: Type 2 Questions -->
+      <div id="taq-sub-type2" class="space-y-4">
+        <div class="card-surface rounded-2xl p-3.5 flex flex-wrap items-center justify-between gap-2">
+          <div id="q2-chapter-pills" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1"></div>
+          <button id="q2-unmastered-btn" type="button" class="pill-btn text-xs">غَيْرُ المُتْقَنَةِ فَقَطْ</button>
+        </div>
+        <div id="q2-list" class="space-y-4"></div>
+      </div>
+
+      <!-- Sub-view 2: Atlas of 80 Tables + Cloze -->
+      <div id="taq-sub-atlas" class="hidden space-y-4">
+        <div class="card-surface rounded-2xl p-4 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex flex-wrap items-center gap-2">
+              <button id="atlas-cloze-btn" type="button" class="pill-btn text-xs">🙈 وَضْعُ التَّسْمِيعِ (إِخْفَاءُ خَلَايَا الحُكْمِ وَالعِلَّةِ)</button>
+              <button id="atlas-reveal-all-btn" type="button" class="pill-btn text-xs hidden">👁️ كَشْفُ الكُلِّ</button>
+            </div>
+            <input id="atlas-search-input" type="search" placeholder="ابْحَثْ فِي عَنَاوِينِ الجَدَاوِلِ الـ ٨٠..." class="w-full sm:w-64 px-3 py-1.5 rounded-xl text-xs subtle-surface focus:outline-none" />
+          </div>
+          <div id="atlas-chapter-pills" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1"></div>
+        </div>
+        <div id="atlas-list" class="space-y-4"></div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 5: SHAWAHID & SCHOLARS ==================== -->
+    <section id="view-shawahid" class="hidden space-y-4">
+      <div class="card-surface rounded-2xl p-4 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex flex-wrap gap-2">
+          <button type="button" data-sh-sub="shawahid" class="pill-btn active">📜 فِهْرِسُ الشَّوَاهِدِ القُرْآنِيَّةِ وَالشِّعْرِيَّةِ (٢٥)</button>
+          <button type="button" data-sh-sub="scholars" class="pill-btn">🏛️ مَوْسُوعَةُ آرَاءِ النُّحَاةِ وَالقَبَائِلِ (٩٤)</button>
+        </div>
+      </div>
+
+      <!-- Sub-view 1: Shawahid -->
+      <div id="sh-sub-shawahid" class="space-y-4">
+        <div class="card-surface rounded-2xl p-4 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div id="sh-type-pills" class="flex flex-wrap gap-1.5">
+              <button type="button" data-sh-filter="all" class="pill-btn active">الجَمِيعُ (٢٥)</button>
+              <button type="button" data-sh-filter="quran" class="pill-btn">الشَّوَاهِدُ القُرْآنِيَّةُ (٣)</button>
+              <button type="button" data-sh-filter="poetry" class="pill-btn">الشَّوَاهِدُ الشِّعْرِيَّةُ (٢٢)</button>
+              <button type="button" data-sh-filter="examples" class="pill-btn">جَمِيعُ نَظَائِرِ المَقَاطِعِ (١٠٤)</button>
+            </div>
+            <button id="sh-drill-btn" type="button" class="pill-btn text-xs">🙈 وَضْعُ التَّسْمِيعِ (إِخْفَاءُ مَوْضِعِ الشَّاهِدِ)</button>
+          </div>
+          <input id="sh-search-input" type="search" placeholder="ابْحَثْ بِالشَّاهِدِ أَوِ الشَّاعِرِ (جَرِير، ذُو الرُّمَّةِ، امْرُؤُ القَيْسِ، حَاتِم...)..." class="w-full px-3.5 py-2 rounded-xl text-xs sm:text-sm subtle-surface focus:outline-none" />
+        </div>
+        <div id="shawahid-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+      </div>
+
+      <!-- Sub-view 2: Scholars & Tribes -->
+      <div id="sh-sub-scholars" class="hidden space-y-4">
+        <div class="card-surface rounded-2xl p-4 space-y-3">
+          <p class="text-xs sm:text-sm" style="color: var(--text-muted);">جَمْعٌ شَامِلٌ لِتَعْلِيقَاتِ الشُّرَّاحِ الكِبَارِ (٩٤ إِضَاءَةً) مَعَ مَوَاضِعِ الخِلَافِ بَيْنَ الخَلِيلِ وَيُونُسَ وَأَبِي عَمْرٍو وَالقَبَائِلِ.</p>
+          <div id="scholar-pills" class="flex flex-wrap gap-1.5"></div>
+          <input id="scholar-search-input" type="search" placeholder="ابْحَثْ فِي آرَاءِ النُّحَاةِ..." class="w-full px-3.5 py-2 rounded-xl text-xs sm:text-sm subtle-surface focus:outline-none" />
+        </div>
+        <div id="scholars-grid" class="space-y-3"></div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 6: FLASHCARDS & MOCK EXAM ==================== -->
+    <section id="view-quiz" class="hidden space-y-4">
+      <div class="card-surface rounded-2xl p-4 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex flex-wrap gap-2">
+          <button type="button" data-qz-sub="flashcards" class="pill-btn active">🗂️ بِطَاقَاتُ الحِفْظِ السَّرِيعَةِ</button>
+          <button type="button" data-qz-sub="exam" class="pill-btn">🧪 مُحَاكِي الامْتِحَانِ الشَّامِلِ</button>
+        </div>
+      </div>
+
+      <!-- Sub-view 1: Flashcards -->
+      <div id="qz-sub-flashcards" class="space-y-4">
+        <div class="card-surface rounded-2xl p-4 flex flex-wrap items-center justify-between gap-2">
+          <div id="fc-deck-pills" class="flex flex-wrap gap-1.5">
+            <button type="button" data-deck="glossary" class="pill-btn active">مُصْطَلَحَاتُ سِيبَوَيْهِ (٦١)</button>
+            <button type="button" data-deck="shawahid" class="pill-btn">الشَّوَاهِدُ الـ ٢٥</button>
+            <button type="button" data-deck="quotes" class="pill-btn">عِبَارَاتُ المَتْنِ (٥٨)</button>
+          </div>
+          <div class="flex items-center gap-2">
+            <button id="fc-unmastered-btn" type="button" class="pill-btn text-xs">غَيْرُ المُتْقَنَةِ فَقَطْ</button>
+            <button id="fc-shuffle-btn" type="button" class="pill-btn text-xs">🔀 خَلْطٌ</button>
+          </div>
+        </div>
+
+        <div class="max-w-3xl mx-auto space-y-4">
+          <div class="card-surface rounded-2xl p-3 flex items-center justify-between text-xs sm:text-sm font-bold">
+            <span>البِطَاقَةُ: <span id="fc-counter" style="color: var(--accent);">١ / ١</span></span>
+            <span>المُتْقَنَةُ: <span id="fc-mastered-count" style="color: var(--gold);">٠</span></span>
+          </div>
+
+          <div class="fc-scene">
+            <div id="fc-card-el" class="fc-card" tabindex="0" role="button" aria-label="اقلب البطاقة">
+              <div class="fc-face fc-front">
+                <span id="fc-front-tag" class="text-xs font-bold px-3 py-1 rounded-full mb-4" style="background: var(--gold-soft); color: var(--gold);"></span>
+                <div id="fc-front-text" class="font-classical-lg font-bold leading-relaxed"></div>
+              </div>
+              <div class="fc-face fc-back">
+                <span id="fc-back-tag" class="text-xs font-bold px-3 py-1 rounded-full mb-4 text-white" style="background: var(--accent);"></span>
+                <div id="fc-back-text" class="font-classical text-base sm:text-lg leading-relaxed"></div>
+                <div id="fc-back-sub" class="text-xs sm:text-sm mt-3 pt-2 border-t w-full" style="border-color: var(--border-color); color: var(--text-muted);"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <button id="fc-prev-btn" type="button" class="px-4 py-2.5 rounded-xl card-surface font-bold text-sm cursor-pointer">→ السَّابِقَةُ</button>
+            <div class="flex items-center gap-2">
+              <button id="fc-review-btn" type="button" class="px-4 py-2.5 rounded-xl text-sm font-bold cursor-pointer" style="background: var(--danger-soft); color: var(--danger);">🔄 مُرَاجَعَةٌ</button>
+              <button id="fc-master-btn" type="button" class="px-4 py-2.5 rounded-xl text-sm font-bold text-white cursor-pointer" style="background: var(--accent);">✓ أَتْقَنْتُهَا</button>
+            </div>
+            <button id="fc-next-btn" type="button" class="px-4 py-2.5 rounded-xl card-surface font-bold text-sm cursor-pointer">التَّالِيَةُ ←</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sub-view 2: Mock Exam -->
+      <div id="qz-sub-exam" class="hidden space-y-4">
+        <div id="exam-setup" class="card-surface rounded-2xl p-4 sm:p-6 space-y-4">
+          <div>
+            <h3 class="text-base sm:text-lg font-extrabold" style="color: var(--accent);">إِعْدَادُ اخْتِبَارٍ مَحَاكٍ لِلِامْتِحَانِ</h3>
+            <p class="text-xs sm:text-sm" style="color: var(--text-muted);">اخْتَبِرْ نَفْسَكَ فِي أَسْئِلَةِ الِاخْتِيَارِ الدَّقِيقَةِ (٣٢ سُؤَالًا) وَأَسْئِلَةِ العِبَارَاتِ وَالتَّقْسِيمَاتِ المَقَالِيَّةِ.</p>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <div>
+              <label for="exam-chapter-select" class="block text-xs font-bold mb-1">نِطَاقُ الأَبْوَابِ</label>
+              <select id="exam-chapter-select" class="w-full px-3 py-2.5 rounded-xl text-xs sm:text-sm subtle-surface font-bold">
+                <option value="all">جَمِيعُ الأَبْوَابِ الثَّمَانِيَةِ</option>
+                <option value="ch-1">البَابُ ١: النَّفْيُ بِلَا</option>
+                <option value="ch-2">البَابُ ٢: المَنْفِيُّ المُضَافُ بِلَامِ الإِضَافَةِ</option>
+                <option value="ch-3">البَابُ ٣: مَا يَثْبُتُ فِيهِ التَّنْوِينُ</option>
+                <option value="ch-4">البَابُ ٤: وَصْفُ المَنْفِيِّ</option>
+                <option value="ch-5">البَابُ ٥: وَصْفٌ لَا يَكُونُ إِلَّا مُنَوَّنًا</option>
+                <option value="ch-6">البَابُ ٦: لَا تَسْقُطُ فِيهِ النُّونُ</option>
+                <option value="ch-7">البَابُ ٧: الحَمْلُ عَلَى المَوْضِعِ</option>
+                <option value="ch-8">البَابُ ٨: مَا لَا تُغَيِّرُ فِيهِ لَا</option>
+              </select>
+            </div>
+            <div>
+              <label for="exam-mode-select" class="block text-xs font-bold mb-1">نَوْعُ الِاخْتِبَارِ</label>
+              <select id="exam-mode-select" class="w-full px-3 py-2.5 rounded-xl text-xs sm:text-sm subtle-surface font-bold">
+                <option value="mcq">اخْتِيَارٌ مِنْ مُتَعَدِّدٍ تَشْخِيصِيٌّ (تَصْحِيحٌ آلِيٌّ)</option>
+                <option value="mixed">وَرَقَةٌ امْتِحَانِيَّةٌ مُتَكَامِلَةٌ (اخْتِيَارٌ + عِبَارَاتٌ + تَقْسِيمَاتٌ)</option>
+                <option value="q1">امْتِحَانُ شَرْحِ العِبَارَاتِ فَقَطْ (النَّوْعُ ١)</option>
+                <option value="q2">امْتِحَانُ التَّقْسِيمَاتِ وَالعِلَلِ فَقَطْ (النَّوْعُ ٢)</option>
+              </select>
+            </div>
+            <div>
+              <label for="exam-count-select" class="block text-xs font-bold mb-1">عَدَدُ الأَسْئِلَةِ</label>
+              <select id="exam-count-select" class="w-full px-3 py-2.5 rounded-xl text-xs sm:text-sm subtle-surface font-bold">
+                <option value="5">٥ أَسْئِلَةٍ (سَرِيعٌ)</option>
+                <option value="10" selected>١٠ أَسْئِلَةٍ (مُتَوَسِّطٌ)</option>
+                <option value="20">٢٠ سُؤَالًا (شَامِلٌ)</option>
+                <option value="32">٣٢ سُؤَالًا (كُلُّ الِاخْتِيَارِ مِنْ مُتَعَدِّدٍ)</option>
+              </select>
+            </div>
+          </div>
+          <button id="exam-start-btn" type="button" class="px-6 py-2.5 rounded-xl text-sm font-bold text-white cursor-pointer hover:opacity-90" style="background: var(--accent);">ابْدَأِ الِاخْتِبَارَ الآنَ</button>
+        </div>
+
+        <div id="exam-active" class="hidden space-y-4">
+          <div class="card-surface rounded-2xl p-3.5 flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm font-bold">
+            <span id="exam-progress-text" style="color: var(--accent);"></span>
+            <span id="exam-score-live" style="color: var(--gold);"></span>
+            <button id="exam-quit-btn" type="button" class="pill-btn text-xs">إِنْهَاءٌ / إِعْدَادَاتٌ</button>
+          </div>
+          <div id="exam-question-card" class="card-surface rounded-2xl p-4 sm:p-6 space-y-4"></div>
+        </div>
+
+        <div id="exam-summary" class="hidden card-surface rounded-2xl p-5 sm:p-6 space-y-4"></div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 7: GLOBAL SEARCH ==================== -->
+    <section id="view-search" class="hidden space-y-5">
+      <div class="card-surface rounded-2xl p-4 sm:p-6 space-y-4">
+        <div>
+          <h2 class="text-base sm:text-lg font-extrabold">🔍 البَحْثُ الشَّامِلُ الفَوْرِيُّ (بِدُونِ حَاجَةٍ لِلتَّشْكِيلِ)</h2>
+          <p class="text-xs sm:text-sm" style="color: var(--text-muted);">ابْحَثْ فِي جَمِيعِ المَقَاطِعِ (٣٩) وَالمُصْطَلَحَاتِ (٦١) وَالشُّرَّاحِ (٩٤) وَالجَدَاوِلِ (٨٠) وَالشَّوَاهِدِ (٢٥) وَالأَسْئِلَةِ (٩٥) دُفْعَةً وَاحِدَةً.</p>
+        </div>
+        <input id="global-search-input" type="search" placeholder="مِثَالٌ: خمسه عشر، لا ابا لك، يونس، الفارسي، الرماني، اميمه، سيما، جرير..." class="w-full px-4 py-3 rounded-xl text-sm subtle-surface focus:outline-none" />
+        <div id="global-search-counts" class="flex flex-wrap gap-1.5"></div>
+        <div id="global-search-results" class="space-y-3"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- STUDY PLAN MODAL -->
+  <div id="study-plan-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4" style="background: rgba(10, 15, 20, 0.65); backdrop-filter: blur(4px);">
+    <div class="card-surface rounded-2xl max-w-3xl w-full max-h-[88vh] overflow-y-auto p-5 sm:p-6 space-y-4">
+      <div class="flex items-start justify-between gap-3 border-b pb-3" style="border-color: var(--border-color);">
+        <div>
+          <h2 id="sp-title" class="text-base sm:text-lg font-extrabold" style="color: var(--accent);"></h2>
+          <p id="sp-subtitle" class="text-xs sm:text-sm mt-1" style="color: var(--text-muted);"></p>
+        </div>
+        <div class="flex items-center gap-2 shrink-0">
+          <button id="sp-lang-toggle" type="button" class="pill-btn text-xs">🇮🇩 Bahasa Indonesia</button>
+          <button id="sp-close-btn" type="button" class="w-8 h-8 rounded-full subtle-surface font-bold cursor-pointer">✕</button>
+        </div>
+      </div>
+      <div id="sp-phases" class="space-y-3"></div>
+    </div>
+  </div>
+
+  <!-- READINESS DETAILS MODAL -->
+  <div id="readiness-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4" style="background: rgba(10, 15, 20, 0.65); backdrop-filter: blur(4px);">
+    <div class="card-surface rounded-2xl max-w-xl w-full max-h-[85vh] overflow-y-auto p-5 sm:p-6 space-y-4">
+      <div class="flex items-center justify-between border-b pb-3" style="border-color: var(--border-color);">
+        <h2 class="text-base sm:text-lg font-extrabold" style="color: var(--accent);">📈 تَقَدُّمُ الإِتْقَانِ وَالجَاهِزِيَّةُ</h2>
+        <button id="rd-close-btn" type="button" class="w-8 h-8 rounded-full subtle-surface font-bold cursor-pointer">✕</button>
+      </div>
+      <div id="rd-body" class="space-y-3"></div>
+      <div class="pt-3 border-t flex justify-end" style="border-color: var(--border-color);">
+        <button id="rd-reset-btn" type="button" class="px-3 py-1.5 rounded-xl text-xs font-bold cursor-pointer" style="background: var(--danger-soft); color: var(--danger);">إِعَادَةُ تَعْيِينِ التَّقَدُّمِ</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast-box" role="status" aria-live="polite"></div>
+
+  <script src="./data.js"></script>
+  <script src="./study_extras.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
